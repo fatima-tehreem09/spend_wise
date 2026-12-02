@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "390252916832",
+    "project_id": "spend-wise-fyp-app",
+    "storage_bucket": "spend-wise-fyp-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:390252916832:android:efe71920d7ded148615305",
+        "android_client_info": {
+          "package_name": "com.example.spend_wise"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD0a7Xu-s0u2wygRaeTKiuicdEOtGCgVHg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
